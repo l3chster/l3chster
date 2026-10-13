@@ -11,4 +11,4 @@ I am a 3rd-year Computer Science student at AGH University of Krakow focused on 
 * **Languages & Databases:** Python, SQL (PostgreSQL), Spark SQL
 * **Data Engineering & Processing:** PySpark, Databricks (Delta Lake, Medallion Architecture), Pandas, NumPy
 * **Cloud & Infrastructure:** Azure (ADLS Gen2, Event Hubs, Blob Storage), Linux Shell
-* **Developer Tools:** Git, Jupyter Notebooks, Power BI
+* **Developer Tools:** Git, CI/CD, Jupyter Notebooks, Power BI
