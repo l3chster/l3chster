@@ -1,4 +1,4 @@
-# Hi there, I'm Bartek! 👋
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1500&color=38BDF8&repeat=false&width=600&height=60&lines=Hi+there%2C+I'm+Bartek!+%F0%9F%91%8B)
 
 ### 🏗️ Aspiring Data Engineer | Python & Cloud Data Platforms
 
